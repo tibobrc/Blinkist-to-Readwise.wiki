@@ -12,10 +12,10 @@ Run the downloaded file to install Chrome on your machine.
 ## Step 2: Check your version of Chrome
 
 Launch a Chrome window, and go to the menu **Chrome** (at the top of the window) and click on **About Google Chrome**.  
-![About Google Chrome](https://github.com/tibobrc/Blinkist2Readwise/blob/main/images/about_google_chrome.png)  
+![About Google Chrome](https://github.com/tibobrc/Blinkist2Readwise/blob/media/about_google_chrome.png)  
 
 This will open a new page in which you will be able to see your installed version of Chrome.  
-![Chrome Version](https://github.com/tibobrc/Blinkist2Readwise/blob/main/images/chrome_version.png)  
+![Chrome Version](https://github.com/tibobrc/Blinkist2Readwise/blob/media/chrome_version.png)  
 
 Note this version for the next step.
 
@@ -25,7 +25,7 @@ Head to [this page](https://sites.google.com/a/chromium.org/chromedriver/downloa
 For example, if your Chrome version is 89.X, then download the ChromeDriver version 89.X.  
 
 Unzip the downloaded file, and you should see a **chromedriver** executable file.  
-![Unzip ChromeDriver](https://github.com/tibobrc/Blinkist2Readwise/blob/main/images/chromedriver_unzip.png)  
+![Unzip ChromeDriver](https://github.com/tibobrc/Blinkist2Readwise/blob/media/chromedriver_unzip.png)  
 
 ## Final Step: Add ChromeDriver to your system PATH
 
