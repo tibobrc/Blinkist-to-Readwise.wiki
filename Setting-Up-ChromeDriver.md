@@ -1,4 +1,4 @@
-# Set Up ChromeDriver
+# Setting Up ChromeDriver
 
 ChromeDriver is a separate executable that Selenium WebDriver uses to control Chrome.  
 
